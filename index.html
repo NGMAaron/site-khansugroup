@@ -2,153 +2,366 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Khansu Group</title>
+  <title>Khansu Group </title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Start-up Gabonaise de prestation de services en informatique , en numérique et en intelligence artificielle.">
-  <meta name="keywords" content="informatique, Libreville, Gabon, design, entreprise,numérique, intelligence artificiellec, Afrique, Afrique centrale">
-  <meta name="author" content="khansu groupe">
-  <meta property="og:title" content="khansu groupe - entreprise informatique">
-  <meta property="og:description" content="Start-up Gabonaise de prestation de services en informatique , en numérique et en intelligence artificielle.">
+  <meta name="description" content="Start-up Gabonaise de prestation de services en informatique, en numérique et en intelligence artificielle.">
+  <meta name="keywords" content="informatique, Libreville, Gabon, design, entreprise, numérique, intelligence artificielle, Afrique, Afrique centrale">
+  <meta name="author" content="Khansu Group">
+  <meta property="og:title" content="Khansu Group — Solutions Numériques & IA">
+  <meta property="og:description" content="Start-up Gabonaise de prestation de services en informatique, en numérique et en intelligence artificielle.">
   <meta property="og:image" content="https://www.khansugroup.com/img/khansu.png">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.khansugroup.com/">
   <link rel="icon" href="img/favicon.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="header">
-  <img src="img/Khansu.png" alt="Logo Khansu Group">
-  <p>Start-up Gabonaise de prestation de services en informatique , en numérique et en intelligence artificielle</p>
-</header>
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <a href="#" class="nav-logo">
+      <img src="img/Khansu.png" alt="Khansu Group logo" class="img-logo">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#products">Produits</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#contact" class="nav-cta">Démarrer un projet</a></li>
+    </ul>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
 
-<section class="hero">
-  <h1>Nous créeons des sites web performants & élégants</h1>
-  <p>Des solutions numériques modernes, fiables et accessibles.</p>
-  <a href="#contact" class="btn-secondary">Démarrer un projet</a>
-</section>
-
-<section class="services">
-  <h2>Mes Offres</h2>
-  <div class="offer-grid">
-
-    <div class="offer-card">
-      <h3>Forfait Essentiel</h3>
-      <span class="price">170 000 FCFA</span>
-      <ul>
-        <li>Site vitrine – 5 pages</li>
-        <li>Design professionnel</li>
-        <li>Réseaux sociaux</li>
-        <li>Domaine inclus</li>
-        <li>SEO de base</li>
-      </ul>
-    </div>
-
-    <div class="offer-card featured">
-      <h3>Forfait Pro</h3>
-      <span class="price">270 000 FCFA</span>
-      <ul>
-        <li>Jusqu’à 10 pages</li>
-        <li>Carte GPS & formulaire</li>
-        <li>SEO avancé</li>
-        <li>Performance optimisée</li>
-      </ul>
-    </div>
-
-    <div class="offer-card">
-      <h3>Forfait E-commerce</h3>
-      <span class="price">450 000 FCFA</span>
-      <ul>
-        <li>Jusqu’à 10 pages</li>
-        <li>Carte GPS & formulaire</li>
-        <li>SEO avancé</li>
-        <li>Performance optimisée</li>
-        <li>Manuel d'utilisation du site & formation</li>
-      </ul>
-    </div>
-
-    <div class="offer-card ">
-      <h3>Forfait hébergement & maintenance</h3>
-      <span class="price">18 000 FCFA/mois</span>
-      <span class="price"> 200 000 FCFA/an</span>
-      <ul>
-        <li> Hébergement sécurisé </li>
-        <li>Mise à jour technique </li>
-        <li>Sauvegardes régulière</li>
-        <li>Assistance et maintenance</li>
-      </ul>
-    </div>
-
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#services" class="mobile-link">Services</a></li>
+      <li><a href="#about" class="mobile-link">À propos</a></li>
+      <li><a href="#products" class="mobile-link">Produits</a></li>
+      <li><a href="#clients" class="mobile-link">Clients</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
   </div>
-</section>
 
-<section class="about">
-  <h2>À propos de moi</h2>
-  <div class="about-grid">
-    <img src="img/moi2.png" alt="Ngomo Aaron">
-    <div>
-      <p>
-        Je suis Ngomo Aaron, développeur web et fondateur de Khansu Group. Passionné par la technologie et le numérique, je conçois des solutions web modernes, performantes et durables, en combinant rigueur technique, sens du design et compréhension des besoins réels.
-
-Maîtrisant aussi bien le frontend que le backend (HTML, CSS, JavaScript, PHP, MySQL), j’aspire à créer des plateformes utiles, accessibles et capables d’avoir un impact concret sur les entreprises et les projets en Afrique et au-delà.
-Mon ambition est claire : bâtir des produits numériques solides, accompagner la transformation digitale et faire de Khansu Group une référence en matière d’innovation et de fiabilité.
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Start-up Gabonaise · Libreville
+      </div>
+      <h1 class="hero-title">
+        Construisons votre<br>
+        <em>présence digitale</em><br>
+        sur mesure.
+      </h1>
+      <p class="hero-sub">
+        Solutions web modernes, fiables et accessibles —<br class="br-desktop">
+        conçues pour avoir un impact réel en Afrique et au-delà.
       </p>
-      <p class="skills">
-        HTML • CSS • JS • PHP • MySQL<br>
-        Git • API • WebSocket • Figma
-      </p>
-      <a href="#contact" class="btn-secondary">Me contacter</a>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Démarrer un projet</a>
+        <a href="#services" class="btn-ghost">Voir nos offres</a>
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="products">
-  <h2>Nos Produits</h2>
-  <div class="products-grid">
-    <a class="product-card" href="https://www.proj-invest.com" target="_blank">
-      <img src="img/projinvest.png" alt="ProjeInvest">
-      <h3>ProjeInvest</h3>
-      <p>Mise en relation de porteurs de projets & investisseurs</p>
-    </a>
-  </div>
-</section>
-
-<section class="clients">
-  <h2>Ils nous ont fait confiance</h2>
-  <div class="clients-grid">
-    <img src="img/archi.jpg" alt="Client">
-    <img src="img/cao.jpg" alt="Client">
-    <img src="img/logo.jpg" alt="Client">
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <h2>Contactez-nous</h2>
-  <p class="contact-intro">
-    Un projet ? Une idée ? Parlons-en.
-  </p>
-
-  <div class="contact-grid">
-    <a href="mailto:khansugroupe@gmail.com" class="contact-card">
-      📧 khansugroupe@gmail.com
-    </a>
-
-    <a href="https://wa.me/233534290351" target="_blank" class="contact-card">
-      📱 WhatsApp
-    </a>
-
-    <div class="contact-card">
-      🌍
-      <a href="https://www.facebook.com/share/16UxoKKzqR/" target="_blank">Facebook</a> |
-      <a href="https://www.instagram.com/khansugroup" target="_blank">Instagram</a>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <div class="hero-scroll-hint">
+      <span>Défiler</span>
+      <div class="scroll-line"></div>
     </div>
-  </div>
-</section>
+  </section>
 
-<footer class="footer">
-  <p>© 2026 Ngomo Aaron — Khansu Group</p>
-  <p>Libreville, Gabon | +241 074800092</p>
-</footer>
+  <!-- SERVICES -->
+  <section class="services section-pad" id="services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Nos offres</p>
+        <h2>Des forfaits clairs,<br>pour chaque besoin.</h2>
+      </div>
 
+      <div class="offer-grid">
+
+        <div class="offer-card">
+          <div class="offer-icon">⬡</div>
+          <h3>Forfait Essentiel</h3>
+          <div class="offer-price">
+            <span class="price-amount">170 000</span>
+            <span class="price-currency">FCFA</span>
+          </div>
+          <ul class="offer-list">
+            <li>Site vitrine · 5 pages</li>
+            <li>Design professionnel</li>
+            <li>Intégration réseaux sociaux</li>
+            <li>Nom de domaine inclus</li>
+            <li>SEO de base</li>
+          </ul>
+          <a href="#contact" class="btn-card">Choisir ce forfait</a>
+        </div>
+
+        <div class="offer-card offer-featured">
+          <div class="offer-badge-top">Populaire</div>
+          <div class="offer-icon">◈</div>
+          <h3>Forfait Pro</h3>
+          <div class="offer-price">
+            <span class="price-amount">270 000</span>
+            <span class="price-currency">FCFA</span>
+          </div>
+          <ul class="offer-list">
+            <li>Jusqu'à 10 pages</li>
+            <li>Carte GPS & formulaire de contact</li>
+            <li>SEO avancé</li>
+            <li>Performance optimisée</li>
+            <li>Nom de domaine inclus</li>
+          </ul>
+          <a href="#contact" class="btn-card-dark">Choisir ce forfait</a>
+        </div>
+
+        <div class="offer-card">
+          <div class="offer-icon">⬢</div>
+          <h3>Forfait E-commerce</h3>
+          <div class="offer-price">
+            <span class="price-amount">450 000</span>
+            <span class="price-currency">FCFA</span>
+          </div>
+          <ul class="offer-list">
+            <li>Jusqu'à 10 pages</li>
+            <li>Catalogue produits & paiement</li>
+            <li>SEO avancé</li>
+            <li>Performance optimisée</li>
+            <li>Formation & manuel d'utilisation</li>
+          </ul>
+          <a href="#contact" class="btn-card">Choisir ce forfait</a>
+        </div>
+
+        <div class="offer-card offer-maintenance">
+          <div class="offer-icon">⟳</div>
+          <h3>Hébergement & Maintenance</h3>
+          <div class="offer-price-dual">
+            <div>
+              <span class="price-amount">18 000</span>
+              <span class="price-currency">FCFA / mois</span>
+            </div>
+            <div class="price-divider">ou</div>
+            <div>
+              <span class="price-amount">200 000</span>
+              <span class="price-currency">FCFA / an</span>
+            </div>
+          </div>
+          <ul class="offer-list">
+            <li>Hébergement sécurisé</li>
+            <li>Mises à jour techniques</li>
+            <li>Sauvegardes régulières</li>
+            <li>Assistance prioritaire</li>
+          </ul>
+          <a href="#contact" class="btn-card">Nous contacter</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section-pad" id="about">
+    <div class="container">
+      <div class="about-inner">
+        <div class="about-image-wrap">
+          <div class="about-image-bg"></div>
+          <img src="img/moi2.png" alt="Ngomo Aaron — Fondateur de Khansu Group" class="about-img">
+          <div class="about-card-float">
+            <span class="float-emoji">🏆</span>
+            <div>
+              <strong>Fondateur</strong>
+              <p>Khansu Group</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">À propos</p>
+          <h2>Ngomo Aaron,<br>développeur web & fondateur.</h2>
+          <p class="about-bio">
+            Passionné par la technologie et le numérique, nous conçevons des solutions web modernes, performantes et durables — 
+            en combinant rigueur technique, sens du design et compréhension des besoins réels.
+          </p>
+          <p class="about-bio">
+            Maîtrisant aussi bien le frontend que le backend, notre ambition est de bâtir des produits numériques solides, 
+            d'accompagner la transformation digitale et de faire de Khansu Group une référence en Afrique centrale.
+          </p>
+          <div class="skills-wrap">
+            <span class="skill-tag">HTML</span>
+            <span class="skill-tag">CSS</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">API REST</span>
+            <span class="skill-tag">WebSocket</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+          <a href="#contact" class="btn-primary">Me contacter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products section-pad" id="products">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Nos produits</p>
+        <h2>Ce que nous avons bâti.</h2>
+      </div>
+      <div class="products-grid">
+        <a class="product-card" href="https://www.proj-invest.com" target="_blank" rel="noopener noreferrer">
+          <div class="product-img-wrap">
+            <img src="img/projinvest.png" alt="ProjeInvest — Plateforme de mise en relation">
+            <div class="product-overlay">
+              <span>Voir le projet →</span>
+            </div>
+          </div>
+          <div class="product-info">
+            <h3>ProjeInvest</h3>
+            <p>Mise en relation de porteurs de projets et d'investisseurs en Afrique.</p>
+            <span class="product-tag">Plateforme web</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="clients section-pad" id="clients">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Références</p>
+        <h2>Ils nous ont fait confiance.</h2>
+      </div>
+      <div class="clients-row">
+        <div class="client-item">
+          <img src="img/archi.jpg" alt="Client Khansu Group">
+        </div>
+        <div class="client-item">
+          <img src="img/cao.jpg" alt="Client Khansu Group">
+        </div>
+        <div class="client-item">
+          <img src="img/logo.jpg" alt="Client Khansu Group">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section-pad" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <p class="section-label">Contact</p>
+          <h2>Un projet ?<br>Parlons-en.</h2>
+          <p class="contact-intro">Vous avez une idée, un projet ou une question ? Je vous réponds rapidement.</p>
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <span class="detail-icon">📍</span>
+              <span>Libreville, Gabon</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-icon">📞</span>
+              <a href="tel:+241074800092">+241 074 800 092</a>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-icon">✉️</span>
+              <a href="mailto:khansugroupe@gmail.com">khansugroupe@gmail.com</a>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <div class="contact-card-grid">
+            <a href="mailto:khansugroupe@gmail.com" class="contact-channel">
+              <div class="channel-icon">✉</div>
+              <h4>Email</h4>
+              <p>khansugroupe@gmail.com</p>
+            </a>
+            <a href="https://wa.me/233534290351" target="_blank" rel="noopener noreferrer" class="contact-channel">
+              <div class="channel-icon">💬</div>
+              <h4>WhatsApp</h4>
+              <p>Réponse rapide garantie</p>
+            </a>
+            <a href="https://www.facebook.com/share/16UxoKKzqR/" target="_blank" rel="noopener noreferrer" class="contact-channel">
+              <div class="channel-icon">f</div>
+              <h4>Facebook</h4>
+              <p>Khansu Group</p>
+            </a>
+            <a href="https://www.instagram.com/khansugroup" target="_blank" rel="noopener noreferrer" class="contact-channel">
+              <div class="channel-icon">◎</div>
+              <h4>Instagram</h4>
+              <p>@khansugroup</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="footer-logo-link">
+          <img src="img/Khansu.png" alt="Khansu Group logo" class="footer-img-logo">
+        </a>
+        <p>Khansu Group · Start-up gabonaise<br>de prestations de services en numérique, 
+          en informatique et en intelligence artilicielle</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#about">À propos</a>
+        <a href="#products">Produits</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">© 2026 Ngomo Aaron — Khansu Group. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Burger menu
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    burger.addEventListener('click', () => {
+      burger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+      document.body.classList.toggle('no-scroll');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        burger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        document.body.classList.remove('no-scroll');
+      });
+    });
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.offer-card, .product-card, .contact-channel, .client-item, .about-inner');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
